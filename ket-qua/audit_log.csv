@@ -6,3 +6,6 @@ sequence_03,6,10,cam05,P3,check moving_only sync flag cam05,cuboid shifts left o
 sequence_03,7,10,cam05,P3,check moving_only sync flag cam05,cuboid shifts left of moving car while parked cars align (SNS sync confirmed)
 sequence_04,0,5,cam01,P4,size_plausible,Hop 9.5m qua dai so voi cum diem LiDAR xe ~4.5m o giua 2 dau hop rong (dung - LBL)
 sequence_04,6,90,cam01,P4,no_support,Box ma ghost frame 4-11 khong co diem LiDAR <10 pts va khong co xe that (dung - MDL/LBL)
+
+sequence_05,14,1,cam01,P2,verify calib_step 0.75 deg on cam01 frames 12-19,confirmed: all parked and moving cars shifted off body ~12-22px on cam01 (SNS)
+sequence_05,15,3,cam01,P2,verify implied_speed 95/91 m/s on tracks 3 and 8 frames 14-15,confirmed: track 3 and track 8 swapped IDs between frame 14 and 15 (LBL)

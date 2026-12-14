@@ -11,6 +11,6 @@ sequence_03,cam05,khong,co,1,0,SNS,Rework,Dong bo lai timestamp cam05-LiDAR doan
 sequence_04,cam01,khong,khong,0,0,,Release,Dat nguong calib/sync (1.5-4.4 px); rieng track 5 (LBL) va track 90 (MDL/LBL) rework nhan
 sequence_04,cam03,khong,khong,0,0,,Release,Dat nguong calib/sync (1.5-4.4 px); rieng track 5 (LBL) va track 90 (MDL/LBL) rework nhan
 sequence_04,cam05,khong,khong,0,0,,Release,Dat nguong calib/sync (1.5-4.4 px); rieng track 5 (LBL) va track 90 (MDL/LBL) rework nhan
-sequence_05,cam01,12,khong,1,0,SNS,Rework,Hieu chinh lai ngoai tham so cam01 tu frame 12-19 (lech 0.75 deg > 0.5 deg, ~12-22 px tren xe do va xe chay) va kiem lai residual < 9 px
-sequence_05,cam03,khong,khong,0,0,,Release,Dat nguong calib (<0.5 deg) va dong bo; rieng track 3 va track 8 (frame 14-15, ID swap 95/91 m/s) rework nhan LBL
-sequence_05,cam05,khong,khong,0,0,,Release,Dat nguong calib (<0.5 deg) va dong bo; rieng track 3 va track 8 (frame 14-15, ID swap 95/91 m/s) rework nhan LBL
+sequence_05,cam01,12,khong,1,0,SNS,Rework,"Hieu chinh lai ngoai tham so cam01 tu frame 12-19 (lech 0.75 deg > 0.5 deg, ~12-22 px tren xe do va xe chay) va kiem lai residual < 9 px"
+sequence_05,cam03,khong,khong,0,0,,Release,"Dat nguong calib (<0.5 deg) va dong bo; rieng track 3 va track 8 (frame 14-15, ID swap 95/91 m/s) rework nhan LBL"
+sequence_05,cam05,khong,khong,0,0,,Release,"Dat nguong calib (<0.5 deg) va dong bo; rieng track 3 va track 8 (frame 14-15, ID swap 95/91 m/s) rework nhan LBL"
