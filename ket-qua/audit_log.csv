@@ -1,0 +1,8 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,10,4,cam03,P2,verify calib_step 1.10 deg on cam03 frames 8-19,confirmed: both parked (track 4) and moving cars shifted off body ~20px on cam03 (SNS)
+sequence_01,12,3,cam01,P2,verify size_drift +25% on track 3 frames 10-19,confirmed: cuboid extends ~50cm past LiDAR points front and back (LBL)
+sequence_03,5,10,cam05,P3,check moving_only sync flag cam05,cuboid shifts left of moving car while parked cars align (SNS sync confirmed)
+sequence_03,6,10,cam05,P3,check moving_only sync flag cam05,cuboid shifts left of moving car while parked cars align (SNS sync confirmed)
+sequence_03,7,10,cam05,P3,check moving_only sync flag cam05,cuboid shifts left of moving car while parked cars align (SNS sync confirmed)
+sequence_04,0,5,cam01,P4,size_plausible,Hop 9.5m qua dai so voi cum diem LiDAR xe ~4.5m o giua 2 dau hop rong (dung - LBL)
+sequence_04,6,90,cam01,P4,no_support,Box ma ghost frame 4-11 khong co diem LiDAR <10 pts va khong co xe that (dung - MDL/LBL)
