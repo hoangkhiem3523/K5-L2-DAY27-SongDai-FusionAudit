@@ -1,0 +1,13 @@
+# Day 27 · ngưỡng của nhóm. Mỗi dòng một lý do lấy từ track_health_0N.csv.
+calib_deg: 0.5          # tiêu chí lô, không đổi
+calib_min_frames: 3     # lý do: mỗi sequence dài 20 frame (10 Hz = 0.1 s/frame), yêu cầu >= 3 frame liên tiếp (0.3 s) vượt 0.5 deg (~9 px) để lọc nhiễu đơn lẻ nhưng vẫn bắt chắc lệch calibration nhảy bậc.
+moving_px: 6.0          # lý do: 38/40 track sạch trên seq01..04 có median_residual_px trong [1.4, 4.8] px; ngưỡng 6.0 px tách rõ nền sạch và bắt ngoại lai xe chạy seq03 track 10 (6.6 px).
+moving_speed_ms: 2.0    # lý do: nhóm xe đỗ (track 1..6) có speed_ms trong [0.0, 0.75] m/s, nhóm xe chạy (track 7..10) trong [6.77, 13.36] m/s; đặt 2.0 m/s nằm gọn ở khoảng trống giữa hai cụm.
+size_cv: 0.05           # lý do: 38/41 track có size_cv = 0.0, 2 track nhiễu nhẹ ở seq03 (track 4: 0.0208, track 6: 0.0210), ngoại lai rõ ở seq01 track 3 (0.1111); 0.05 tách sạch nhiễu và lỗi drift thật.
+yaw_jump_deg: 120       # lý do: 40/41 track có max_yaw_jump_deg = 0.0 deg, ngoại lai lật hướng rõ ở seq03 track 2 (180.0 deg); ngưỡng 120 deg bắt chắc cú lật 180 deg mà không nhạy nhiễu góc nhỏ.
+v_max_car_ms: 40        # lý do: toàn bộ 40 track xe hợp lệ có speed_ms <= 13.36 m/s (~48 km/h); đặt 40 m/s (~3x max thực tế) tránh báo nhầm xe chạy nhanh nhưng vẫn bắt tốt cú nhảy vị trí/ID swap.
+no_support_frames: 3    # lý do: lọc che khuất thoáng qua 1-2 frame nhưng vẫn bắt được box ma không điểm LiDAR kéo dài (như seq04 track 90 xuất hiện 8 frame, median_residual_px trống).
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]
