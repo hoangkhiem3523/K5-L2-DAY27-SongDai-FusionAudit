@@ -2,10 +2,10 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
-- Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Tên nhóm (mã nhóm): SongDai
+- Lớp / Level: K5-L2
+- Nhánh thực hiện: B
+- Repo nhóm: `K5-L2-DAY27-SongDai-FusionAudit`
 
 ## Thành viên
 
@@ -13,10 +13,11 @@
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-|   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+|   1 | Hoàng Thuận Thiên | 2A202603270 | thienhoang20803@gmail.com | P1 | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
+|   2 | Hoàng Sỹ Khiêm | 2A202603244 | hoangsikhiem3523@gmail.com | P2 | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
+|   3 | Phan Hải Đăng | 2A202603229 | dangphan151295@gmail.com | P3 | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) |
+|   4 | Hoàng Bá Đạt | 2A202603100 | hdat2031@gmail.com | P4 | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+|   5 | Nguyễn Đức Anh | 2A202603209 | nguyenducanhhd3838@gmail.com | P5 | Điều phối (giữ giờ, 5 slide) |
 
 *(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
 
@@ -24,9 +25,9 @@ Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: 6 (speed 0.47 m/s)
+- Xe chạy track: 7 (speed 13.05 m/s)
+- Nhân chứng đang bất đồng (nếu có): Không có ở frame 0 (LiDAR, ảnh cam01/cam03/cam05 và cuboid khớp nhau)
 
 ## Cá nhân
 
