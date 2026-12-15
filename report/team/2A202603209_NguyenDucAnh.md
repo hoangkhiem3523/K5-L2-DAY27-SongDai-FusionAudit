@@ -2,9 +2,9 @@
 
 ## 1. Thông tin thành viên
 
-- Họ tên: (Đức Anh tự điền và commit)
+- Họ tên: Nguyễn Đức Anh
 - MSSV: 2A202603209
-- Email: (Đức Anh tự điền và commit)
+- Email: `nguyenducanhhd3838@gmail.com`
 - Bí danh & vai trò trong nhóm: **P5 — Điều phối & Báo cáo / Slide** (giữ nhịp 180 phút, 2 mốc cứng phút 80 & 135, tổng hợp `report/team/group_report.md` và 5 slide `ket-qua/present.pdf`)
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
